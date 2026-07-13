@@ -71,16 +71,16 @@
             {
               "id": "L1_ECO_005",
               "name": "民营经济增加值占 GDP 比重",
-              "value": null,
+              "value": 37.6,
               "unit": "%",
               "year": 2024,
-              "source": "天津统计年鉴2025",
-              "confidence": "缺失",
+              "source": "天津市人民政府/市统计局2024年经济发展概况",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "年鉴未单独列示民营经济增加值，需从市场监管部门或工商联获取"
+              "note": "民营经济增加值6779.30亿元，同比增6.5%，快于GDP增速1.4个百分点；占比较2023年(37.3%)提升0.3个百分点"
             }
           ]
         },
@@ -384,21 +384,21 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "年鉴未单独列示工业用电量增速，可在天津市电力公司年度报告或能源统计年鉴中获取"
+              "note": "年鉴和统计公报均未列示工业用电量增速。参考：全国第二产业用电量+5.1%；天津规上工业发电量+1.8%（非用电量）；上半年新动能工业用电+7.77%但无全年数。需向国网天津电力公司申请专项数据"
             },
             {
               "id": "L1_CHK_002",
               "name": "货运量增速",
-              "value": null,
+              "value": 4.4,
               "unit": "%",
               "year": 2024,
-              "source": "天津统计年鉴2025",
-              "confidence": "缺失",
+              "source": "2024年天津市统计公报/市交委",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
-              "trend": null,
-              "note": "需从交通运输部/市交委获取货运量增速数据；年鉴表17-01有货运量绝对值但需确认口径"
+              "trend": "up",
+              "note": "全年货运总量59679.91万吨；铁路+3.9%、公路+6.0%、水运+0.4%"
             }
           ]
         }
