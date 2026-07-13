@@ -104,10 +104,14 @@ def validate(indicators_path: str = INDICATORS_PATH) -> dict:
                 # 值域合理性检查
                 iid_upper = iid.upper() if iid else ""
                 if isinstance(value, (int, float)):
-                    # 百分比类指标
-                    if "%" in item.get("unit", ""):
+                    # 百分比类指标（非增速类）：应在 0-100 范围
+                    if "%" in item.get("unit", "") and "增速" not in item.get("name", "") and "增长率" not in item.get("name", ""):
                         if value < 0 or value > 100:
                             warnings.append(f"[{iid}] {item.get('name')}: {value}% 超出合理范围 (0-100)")
+                    # 增速类指标：允许负值，范围 -100~+200
+                    if "%" in item.get("unit", "") and ("增速" in item.get("name", "") or "增长率" in item.get("name", "")):
+                        if value < -100 or value > 200:
+                            warnings.append(f"[{iid}] {item.get('name')}: {value}% 增速异常")
 
     # 4. 覆盖率统计
     total = stats["total_defined"]
