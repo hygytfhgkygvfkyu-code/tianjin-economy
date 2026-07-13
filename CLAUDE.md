@@ -15,6 +15,7 @@
 | [tech-stack.md](tech-stack.md) | 技术选型、数据模型、目录结构 |
 | [ui-design.md](ui-design.md) | UI 设计规范（颜色、字体、组件） |
 | [development-plan.md](development-plan.md) | 分阶段开发计划 |
+| [docs/data-sources.md](docs/data-sources.md) | 数据来源实操指南（官网链接+下载步骤） |
 | [devlog/](devlog/) | 开发日志目录 |
 
 ## 核心约定
