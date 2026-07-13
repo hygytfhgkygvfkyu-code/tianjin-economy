@@ -18,9 +18,11 @@ Thumbs.db
 desktop.ini
 
 # Data raw files (large PDF/Excel — keep structure, ignore contents)
-# 如果原始文件太大，取消下面的注释：
-# data/raw/**/*.pdf
-# data/raw/**/*.xlsx
+data/raw/统计年鉴/天津统计年鉴2025/
+data/raw/政府工作报告/*
+data/raw/财政决算/*
+data/raw/统计公报/*
+data/raw/其他来源/*
 
 # Node (如果将来用)
 node_modules/
