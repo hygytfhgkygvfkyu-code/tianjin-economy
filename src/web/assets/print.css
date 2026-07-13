@@ -1,0 +1,12 @@
+/* ===== 打印样式 ===== */
+@media print {
+  .top-nav, .page-footer, .back-to-top, .theme-toggle,
+  .breadcrumb, .nav-toggle { display: none !important; }
+
+  body { background: #fff; color: #000; font-size: 12px; }
+  .page-section { padding: 24px 0; page-break-inside: avoid; }
+  .indicator-card { box-shadow: none; border: 1px solid #ddd; }
+  .chart-container { min-height: 300px; page-break-inside: avoid; }
+  .assessment-box { box-shadow: none; border: 1px solid #ddd; }
+  a { color: #000; }
+}
