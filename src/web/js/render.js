@@ -172,7 +172,7 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
   if (!layer) return '<div class="error-bar">层数据未找到</div>';
 
   const sections = layer.sections;
-  let html = `<h2>${layerTitle}</h2><p class="section-subtitle">${layerSubtitle}</p>`;
+  let html = '';
 
   for (const [secName, secData] of Object.entries(sections)) {
     const indicators = secData.indicators;
