@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>天津市经济综合分析</title>
+  <meta name="description" content="天津市2024年度县域经济综合分析报告">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/print.css" media="print">
+</head>
+<body>
+
+  <!-- 导航栏 -->
+  <nav class="top-nav" id="topNav">
+    <div class="nav-inner">
+      <a href="#overview" class="nav-brand">地区经济分析</a>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#overview" class="active">概览</a>
+        <a href="#layer1">第一层</a>
+        <a href="#layer2">第二层</a>
+        <a href="#layer3">第三层</a>
+        <a href="#layer4">第四层</a>
+        <a href="#layer5">第五层</a>
+        <a href="#assessment">综合研判</a>
+        <a href="#sources">数据来源</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主内容区 -->
+  <main class="main-content" id="mainContent">
+
+    <!-- Section 0: 概览 -->
+    <section id="overview" class="page-section">
+      <div class="section-inner" id="overviewContent">
+        <!-- 由 render.js 动态生成 -->
+      </div>
+    </section>
+
+    <!-- Section 1: 第一层 -->
+    <section id="layer1" class="page-section">
+      <div class="section-inner" id="layer1Content">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>第一层：核心总量指标</span></div>
+        <h2>第一层：核心总量指标</h2>
+        <p class="section-subtitle">县域经济基本面画像 —— 2024年度天津市全市口径</p>
+        <div class="layer-sections" id="layer1Sections"></div>
+        <div class="chart-row" id="layer1Charts"></div>
+        <div class="assessment-outlet" id="layer1Assessment"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: 第二层 -->
+    <section id="layer2" class="page-section">
+      <div class="section-inner" id="layer2Content">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>第二层：产业结构占比</span></div>
+        <h2>第二层：产业结构占比</h2>
+        <p class="section-subtitle">县域经济支柱拆解 —— 识别核心支撑产业与就业载体</p>
+        <div class="layer-sections" id="layer2Sections"></div>
+        <div class="chart-row" id="layer2Charts"></div>
+        <div class="assessment-outlet" id="layer2Assessment"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: 第三层 -->
+    <section id="layer3" class="page-section">
+      <div class="section-inner" id="layer3Content">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>第三层：发展潜力与风险研判</span></div>
+        <h2>第三层：发展潜力与风险研判</h2>
+        <p class="section-subtitle">可持续性评估 —— 跳出当期数据，判断中长期增长动力与潜在风险</p>
+        <div class="layer-sections" id="layer3Sections"></div>
+        <div class="chart-row" id="layer3Charts"></div>
+        <div class="assessment-outlet" id="layer3Assessment"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: 第四层 -->
+    <section id="layer4" class="page-section">
+      <div class="section-inner" id="layer4Content">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>第四层：空间格局与产业载体</span></div>
+        <h2>第四层：空间格局与产业载体</h2>
+        <p class="section-subtitle">增量落地的承载力 —— 评估承载产业落地的物理空间、通道条件与项目储备</p>
+        <div class="layer-sections" id="layer4Sections"></div>
+        <div class="chart-row" id="layer4Charts"></div>
+        <div class="assessment-outlet" id="layer4Assessment"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: 第五层 -->
+    <section id="layer5" class="page-section">
+      <div class="section-inner" id="layer5Content">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>第五层：社会发展与人才生态</span></div>
+        <h2>第五层：社会发展与人才生态</h2>
+        <p class="section-subtitle">软环境与人力资本评估 —— 公共服务承载力、人才供给质量、供需匹配</p>
+        <div class="layer-sections" id="layer5Sections"></div>
+        <div class="chart-row" id="layer5Charts"></div>
+        <div class="assessment-outlet" id="layer5Assessment"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: 综合研判 -->
+    <section id="assessment" class="page-section">
+      <div class="section-inner" id="assessmentContent">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>综合研判</span></div>
+        <h2>综合研判总表</h2>
+        <div class="assessment-table-wrap" id="assessmentTable"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: 数据来源 -->
+    <section id="sources" class="page-section">
+      <div class="section-inner" id="sourcesContent">
+        <div class="breadcrumb"><a href="#overview">概览</a><span class="sep">›</span><span>数据来源</span></div>
+        <h2>数据来源追溯</h2>
+        <div class="sources-wrap" id="sourcesTable"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <p>数据来源：天津市统计局、天津市财政局、天津市工信局等官方公开发布数据</p>
+      <p id="footerUpdate">数据更新于 —</p>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+  <!-- 暗色模式切换 -->
+  <button class="theme-toggle" id="themeToggle" aria-label="切换暗色模式">
+    <span class="theme-icon">🌙</span>
+  </button>
+
+  <!-- ECharts（国内CDN + 回退） -->
+  <script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.5.0/echarts.min.js"
+          onerror="var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/echarts@5.5/dist/echarts.min.js';document.head.appendChild(s);">
+  </script>
+  <script src="js/data-embedded.js"></script>
+  <script src="js/core-analysis.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
