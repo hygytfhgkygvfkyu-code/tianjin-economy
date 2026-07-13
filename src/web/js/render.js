@@ -176,25 +176,32 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
 
   for (const [secName, secData] of Object.entries(sections)) {
     const indicators = secData.indicators;
-    // 判断该 section 的数据类型
-    const hasNumeric = indicators.some(i => typeof i.value === 'number');
-    const hasText = indicators.some(i => typeof i.value === 'string');
-    const hasMissing = indicators.some(i => i.value === null || i.value === undefined);
-
     html += `<div class="section-block"><h3>${secName}</h3>`;
 
-    if (hasText && !hasNumeric) {
-      // 纯文字/列表型 section
-      for (const ind of indicators) {
-        if (ind.value !== null && ind.value !== undefined) {
-          html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)}</div>`;
-        } else {
-          html += `<div class="text-value" style="color:var(--color-text-tertiary)"><strong>${ind.name}</strong>：数据暂缺</div>`;
-        }
+    // 按值类型分组：数值→卡片，文字→文本块
+    const numIndicators = [];
+    const textIndicators = [];
+
+    for (const ind of indicators) {
+      if (typeof ind.value === 'number') {
+        numIndicators.push(ind);
+      } else {
+        textIndicators.push(ind);
       }
-    } else {
-      // 数值型 section → 卡片
-      html += renderCardGrid(indicators);
+    }
+
+    // 数值指标 → 卡片网格
+    if (numIndicators.length > 0) {
+      html += renderCardGrid(numIndicators);
+    }
+
+    // 文字/缺失指标 → 文本块
+    for (const ind of textIndicators) {
+      if (ind.value !== null && ind.value !== undefined) {
+        html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)} ${ind.unit !== '文字' ? ind.unit : ''}</div>`;
+      } else {
+        html += `<div class="text-value" style="color:var(--color-text-tertiary)"><strong>${ind.name}</strong>：数据暂缺</div>`;
+      }
     }
 
     html += '</div>';

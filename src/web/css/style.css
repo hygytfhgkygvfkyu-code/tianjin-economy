@@ -248,7 +248,8 @@ a:hover { text-decoration: underline; }
 }
 
 /* ===== Text Value Display ===== */
-.text-value { font-size: 14px; color: var(--color-text); line-height: 1.6; white-space: pre-wrap; }
+.text-value { font-size: 15px; color: var(--color-text); line-height: 1.6; margin-bottom: 8px; padding: 8px 12px; background: var(--color-surface); border-radius: var(--radius-sm); }
+.text-value strong { font-weight: 500; color: var(--color-text-secondary); margin-right: 4px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag-list .tag-item { padding: 4px 12px; border-radius: 20px; font-size: 13px;
   background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-text); }
