@@ -208,7 +208,39 @@
         </div>
       </div>
 
-      <!-- 板块5: 发展建议 -->
+      <!-- 板块5: 高考志愿参考 -->
+      <div class="analysis-section" style="margin-top:var(--space-xl)">
+        <h3>高考志愿参考 · 天津产业 × 专业 × 院校</h3>
+        <p class="section-subtitle">基于12条重点产业链紧缺方向和天津高校学科评估结果，给高考生的志愿填报建议。四年后毕业时，天津制造业投资增速12.7%、技改投资+15.1%、数字经济+12.5%——这些产业不是在收缩而是在扩张。</p>
+
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>产业方向</th><th>推荐专业</th><th>天津强势院校</th><th>就业前景</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="dim-name">信创 / 软件</td><td>计算机科学、软件工程、人工智能、信息安全</td><td>天大(A-)、南开(B+)、天工大</td><td class="dim-hl">★ 紧缺，软件业增速12.5%</td></tr>
+              <tr><td class="dim-name">集成电路</td><td>微电子、电子科学与技术、集成电路设计</td><td>天大、南开</td><td class="dim-hl">★ 紧缺TOP1，缺口超16万</td></tr>
+              <tr><td class="dim-name">生物医药</td><td>药学、生物工程、临床医学、生物医学工程</td><td>天医大(双一流)、天大、南开</td><td class="dim-hl">★ 紧缺，增加值+10.5%</td></tr>
+              <tr><td class="dim-name">航空航天</td><td>飞行器设计、自动化、机械工程、材料</td><td>天大、中国民航大学</td><td class="dim-hl">★ 紧缺，国家战略产业</td></tr>
+              <tr><td class="dim-name">电气 / 装备</td><td>电气工程、机械制造、自动化、测控</td><td>天大(A-)、天工大</td><td>● 需求量大，体量最大（占规上33.7%）</td></tr>
+              <tr><td class="dim-name">化工 / 材料</td><td>化学工程（天大A+全国顶尖）、材料科学</td><td>天大(A+)、天工大</td><td>● 传统强项，就业稳定</td></tr>
+              <tr><td class="dim-name">新能源</td><td>新能源科学、储能、电力电子</td><td>天大、天工大</td><td class="dim-hl">★ 新兴方向，充电桩7.5万+</td></tr>
+              <tr><td class="dim-name">数字经济 / 电商</td><td>电子商务、数据科学、供应链管理</td><td>天大、南开、天财</td><td>● 直播零售+29.3%，创业机会多</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="employment-tips">
+          <h4>给高考生的务实建议</h4>
+          <div class="tip-item"><strong>1. "跟着产业链选专业"：</strong>天津12条重点产业链就是四年后的就业地图。紧缺专业TOP5（集成电路、航空航天、电气自动化、生物医药、软件）对应的产业还在扩张，选对专业=毕业即就业。制造业投资+12.7%、技改投资+15.1%说明这不是短期行情。</div>
+          <div class="tip-item"><strong>2. "注意专业错配"：</strong>天津高校化学工程全国顶尖（天大A+），但产业最缺的是集成电路和软件人才。如果目标是留天津就业，不要盲目追学校王牌专业——化工/材料就业面偏传统，集成电路/软件才是高增长赛道。</div>
+          <div class="tip-item"><strong>3. "天津读书的性价比"：</strong>天大、南开是985/双一流但录取分低于北上同档次高校（天大614 vs 同济660+），天医大211/双一流临床医学实力强，天津工大/天财等市属院校在本地企业认可度高。本科起薪约7000元/月+租房成本为北京1/3，四年后毕业留在天津经济压力远小于北上。</div>
+          <div class="tip-item"><strong>4. "注意留存率这个数字"：</strong>天津高校毕业生本地留存率约55%，近半流向北京和长三角。这意味着如果能选对紧缺专业+留在天津，竞争反而比北上小——因为大量同届毕业生去了北京，天津本地优质岗位反而缺人（技术人才缺口超16万就是证据）。</div>
+        </div>
+      </div>
+
+      <!-- 板块6: 发展建议 -->
       <div class="analysis-section" style="margin-top:var(--space-xl)">
         <h3>发展建议</h3>
         ${sugHTML}
