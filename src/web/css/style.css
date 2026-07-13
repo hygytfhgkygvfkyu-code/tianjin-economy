@@ -256,6 +256,31 @@ a:hover { text-decoration: underline; }
 .tag-list .tag-item { padding: 4px 12px; border-radius: 20px; font-size: 13px;
   background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-text); }
 
+/* ===== 核心指标解读 ===== */
+.analysis-section { margin-top: var(--space-lg); }
+.analysis-section h3 { font-size: 20px; font-weight: 600; margin-bottom: var(--space-md); }
+
+.analysis-item { background: var(--color-surface); border-radius: var(--radius-md);
+  margin-bottom: 8px; overflow: hidden; box-shadow: var(--shadow-card); }
+.analysis-item[open] { box-shadow: var(--shadow-card-hover); }
+
+.analysis-header { padding: 16px 20px; cursor: pointer; display: flex; align-items: center;
+  gap: 12px; user-select: none; list-style: none; }
+.analysis-header::-webkit-details-marker { display: none; }
+.analysis-header::before { content: '▸'; font-size: 12px; color: var(--color-text-tertiary);
+  transition: transform 0.2s; flex-shrink: 0; }
+details[open] .analysis-header::before { transform: rotate(90deg); }
+
+.analysis-name { font-size: 15px; font-weight: 500; color: var(--color-text); flex-shrink: 0; }
+.analysis-value { font-size: 14px; color: var(--color-accent); font-weight: 500;
+  font-variant-numeric: tabular-nums; }
+
+.analysis-body { padding: 0 20px 20px 32px; }
+.analysis-sig { font-size: 14px; line-height: 1.7; color: var(--color-text-secondary); margin-bottom: 8px; }
+.analysis-sig strong { color: var(--color-text); }
+.analysis-judge { font-size: 14px; line-height: 1.7; color: var(--color-text-secondary); }
+.analysis-judge strong { color: var(--color-text); }
+
 /* ===== Enterprise list ===== */
 .enterprise-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--space-sm); }
 .enterprise-list .ent-item { padding: 3px 10px; border-radius: var(--radius-sm);

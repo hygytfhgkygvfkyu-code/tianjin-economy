@@ -223,6 +223,29 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
 
   // 研判结论
   html += createAssessmentBox(`${layerTitle}研判`, [], [], assessmentText);
+
+  // 核心指标解读
+  const layerNum = parseInt(layerKey.match(/\d+/)[0]);
+  const analyses = CORE_ANALYSES[`layer${layerNum}`];
+  if (analyses && analyses.length > 0) {
+    html += '<div class="analysis-section"><h3>核心指标解读</h3>';
+    analyses.forEach((a, i) => {
+      const isFirst = i === 0;
+      html += `
+        <details class="analysis-item" ${isFirst ? 'open' : ''}>
+          <summary class="analysis-header">
+            <span class="analysis-name">${a.name}</span>
+            <span class="analysis-value">${a.val}</span>
+          </summary>
+          <div class="analysis-body">
+            <div class="analysis-sig"><strong>分析作用：</strong>${a.sig}</div>
+            <div class="analysis-judge"><strong>天津判断：</strong>${a.judge}</div>
+          </div>
+        </details>`;
+    });
+    html += '</div>';
+  }
+
   return html;
 }
 
