@@ -21,7 +21,7 @@ function createCard(ind) {
       <div class="card-value">${displayVal}<span class="card-unit">${isMissing ? '' : ind.unit}</span></div>
       <div class="card-meta">
         ${trendIcon}
-        ${ind.note ? `<span style="font-size:12px;color:var(--color-text-tertiary)">${truncate(ind.note, 40)}</span>` : ''}
+        ${ind.note ? `<div class="card-note">${truncate(ind.note, 80)}</div>` : ''}
         ${confidenceTag(ind.confidence || '缺失')}
       </div>
     </div>`;

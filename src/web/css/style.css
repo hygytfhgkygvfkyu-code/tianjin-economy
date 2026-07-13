@@ -129,7 +129,7 @@ a:hover { text-decoration: underline; }
 .card-meta .trend-up { color: var(--color-positive); }
 .card-meta .trend-down { color: var(--color-negative); }
 .card-meta .trend-flat { color: var(--color-text-tertiary); }
-.card-meta .card-source { font-size: 12px; color: var(--color-text-tertiary); }
+.card-note { font-size: 13px; color: var(--color-text-tertiary); margin-top: 8px; line-height: 1.5; word-break: break-word; }
 
 /* ===== Tags ===== */
 .tag {
