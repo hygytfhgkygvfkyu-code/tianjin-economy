@@ -59,22 +59,47 @@ function chartOverviewGDP() {
   });
 }
 
-/** Layer 1: GDP 历年趋势（概览页已有，这里做对比柱状图 vs 全国） */
+/** Layer 1: GDP 对比 + 人均/增速/城镇化率 */
 function chartLayer1GDP() {
   const dom = document.getElementById('layer1Charts');
   if (!dom) return;
-  dom.innerHTML = '<div class="chart-container" id="chart-l1-gdp" style="min-height:400px"></div>';
+  dom.innerHTML = `
+    <div class="chart-container" id="chart-l1-gdp" style="min-height:380px">
+      <div class="chart-title">GDP 总量对比（亿元）</div>
+    </div>
+    <div class="chart-container" id="chart-l1-ratio" style="min-height:380px">
+      <div class="chart-title">人均GDP · 增速 · 城镇化率 对比</div>
+    </div>`;
+  // 图1: GDP
   initChart('chart-l1-gdp', {
     tooltip: { trigger: 'axis' },
     legend: { bottom: 0 },
     grid: { top: 8, right: 16, bottom: 32, left: 60 },
-    xAxis: { type: 'category', data: ['GDP(亿元)','人均GDP(万元)','增速(%)','城镇化率(%)'] },
+    xAxis: { type: 'category', data: ['GDP（亿元）'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
-      { name: '天津', type: 'bar', data: [18024, 13.21, 5.1, 86.01],
-        itemStyle: { color: CHART_COLORS[0], borderRadius: [6,6,0,0] } },
-      { name: '全国均值', type: 'bar', data: [9500, 9.5, 5.0, 66.16],
-        itemStyle: { color: CHART_COLORS[5], borderRadius: [6,6,0,0] } },
+      { name: '天津', type: 'bar', data: [18024.32], barWidth: '35%',
+        itemStyle: { color: CHART_COLORS[0], borderRadius: [6,6,0,0] },
+        label: { show: true, position: 'top', formatter: '{c}', fontSize: 16, fontWeight: 600 } },
+      { name: '全国城市均值', type: 'bar', data: [9500], barWidth: '35%',
+        itemStyle: { color: CHART_COLORS[5], borderRadius: [6,6,0,0] },
+        label: { show: true, position: 'top', formatter: '{c}', fontSize: 16 } },
+    ],
+  });
+  // 图2: 人均GDP / 增速 / 城镇化率（合并到一个图，但量级接近）
+  initChart('chart-l1-ratio', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0 },
+    grid: { top: 8, right: 16, bottom: 32, left: 48 },
+    xAxis: { type: 'category', data: ['人均GDP\n（万元）', 'GDP增速\n（%）', '城镇化率\n（%）'] },
+    yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
+    series: [
+      { name: '天津', type: 'bar', data: [13.21, 5.1, 86.01], barWidth: '30%',
+        itemStyle: { color: CHART_COLORS[0], borderRadius: [6,6,0,0] },
+        label: { show: true, position: 'top', fontSize: 14 } },
+      { name: '全国', type: 'bar', data: [9.5, 5.0, 66.16], barWidth: '30%',
+        itemStyle: { color: CHART_COLORS[5], borderRadius: [6,6,0,0] },
+        label: { show: true, position: 'top', fontSize: 14 } },
     ],
   });
 }
