@@ -212,7 +212,7 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
 
     for (const ind of textIndicators) {
       if (ind.value !== null && ind.value !== undefined) {
-        html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)} ${ind.unit !== '文字' ? ind.unit : ''}</div>`;
+        html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)}</div>`;
       } else {
         html += `<div class="text-value text-value-missing"><strong>${ind.name}</strong>：数据暂缺</div>`;
       }
