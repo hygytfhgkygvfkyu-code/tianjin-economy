@@ -281,6 +281,19 @@ details[open] .analysis-header::before { transform: rotate(90deg); }
 .analysis-judge { font-size: 14px; line-height: 1.7; color: var(--color-text-secondary); }
 .analysis-judge strong { color: var(--color-text); }
 
+/* ===== 综合研判 ===== */
+.assess-hero { text-align: center; padding: var(--space-xl) 0; }
+
+.dim-name { font-weight: 500; color: var(--color-text); white-space: nowrap; }
+.dim-status { font-size: 14px; }
+.dim-hl { color: #248a3d; font-size: 13px; }
+.dim-risk { color: #cc2f26; font-size: 13px; }
+
+.suggest-item { background: var(--color-surface); border-radius: var(--radius-md);
+  padding: 20px; margin-bottom: 10px; box-shadow: var(--shadow-card); }
+.suggest-title { font-size: 16px; font-weight: 600; color: var(--color-text); margin-bottom: 6px; }
+.suggest-text { font-size: 14px; line-height: 1.7; color: var(--color-text-secondary); }
+
 /* ===== Enterprise list ===== */
 .enterprise-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--space-sm); }
 .enterprise-list .ent-item { padding: 3px 10px; border-radius: var(--radius-sm);
