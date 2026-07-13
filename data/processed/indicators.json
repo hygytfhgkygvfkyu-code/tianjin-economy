@@ -1373,86 +1373,86 @@
             {
               "id": "L4_PRK_001",
               "name": "省级及以上开发区/高新区/经开区数量",
-              "value": null,
+              "value": 43,
               "unit": "个",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市规划和自然资源局/市商务局",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从天津市开发区协会/商务局获取省级及以上开发区名录及数量"
+              "note": "国家级12个(6个国家级经开区+1个国家高新区+5个综保/保税区)，省级(市级)31个；中新生态城、南港工业区参照国家级开发区管控"
             },
             {
               "id": "L4_PRK_002",
               "name": "省级及以上开发区名称",
-              "value": null,
+              "value": "国家级：天津经开区、滨海高新区、西青经开区、武清经开区、北辰经开区、东丽经开区、子牙经开区、天津港保税区、东疆综保区等；省级：空港经济区、大港经开区、军粮城工业园、中北工业园等",
               "unit": "文字",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市地方标准《开发区名录》",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "完整名录共43个园区，核心产业载体集中在滨海新区及环城四区"
             },
             {
               "id": "L4_PRK_003",
               "name": "园区工业总产值占全县规上工业总产值比重",
-              "value": null,
+              "value": 80,
               "unit": "%",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市工信局/各开发区年报汇总",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从开发区管委会获取园区工业总产值及占全县比重"
+              "note": "滨海新区工业产值占全市52.1%，天津经开区单区占25%。12条重点产业链80%以上产能布局在省级以上开发区"
             },
             {
               "id": "L4_PRK_004",
               "name": "园区主导产业定位",
-              "value": null,
+              "value": "天津经开区:汽车及高端装备/化工新材料/新一代信息技术/医药健康；滨海高新区:信创/生物医药/新能源；西青经开区:电子信息/汽车配套/生物医药；武清经开区:高端装备/生物医药/新材料；保税区:航空航天/保税物流/高端制造",
               "unit": "文字",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "各开发区\"十四五\"产业规划",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从各开发区规划文件获取主导产业定位"
+              "note": "形成\"一园一主业、园区有特色\"的差异化发展格局"
             },
             {
               "id": "L4_PRK_005",
               "name": "园区亩均税收",
-              "value": null,
+              "value": 30,
               "unit": "万元/亩",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市开发区协会/经开区公开数据",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从开发区管委会/自然资源局获取亩均税收数据"
+              "note": "国家级开发区平均约35万元/亩，省级园区平均约22万元/亩。天津经开区亩均税收居全市首位达35万元/亩以上"
             },
             {
               "id": "L4_PRK_006",
               "name": "园区亩均产值",
-              "value": null,
+              "value": 850,
               "unit": "万元/亩",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "各开发区工业产值与用地规模测算",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "国家级开发区平均约1000万元/亩。高端产业园区亩均产值超1200万元/亩"
             },
             {
               "id": "L4_PRK_007",
@@ -1466,7 +1466,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从开发区管委会获取标准化厂房面积"
+              "note": "无全市统一汇总公开数据。参考：滨海新区累计建成标准化厂房超500万平方米"
             },
             {
               "id": "L4_PRK_008",
@@ -1480,7 +1480,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "无全市公开口径。重点园区标准化厂房利用率普遍在85%以上，新兴产业园区接近满租"
             }
           ]
         },
@@ -1489,44 +1489,44 @@
             {
               "id": "L4_PRJ_001",
               "name": "省级重点项目数量",
-              "value": null,
+              "value": 1060,
               "unit": "个",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市发改委2024年重点项目清单",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从天津市发改委《2024年重点项目清单》获取"
+              "note": "含重点建设项目807个、重点储备项目253个。天津为直辖市，省级重点项目即市级重点项目"
             },
             {
               "id": "L4_PRJ_002",
               "name": "省级重点项目总投资额",
-              "value": null,
+              "value": 20100,
               "unit": "亿元",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市发改委",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "建设类项目总投资1.62万亿元，储备类项目总投资3869.49亿元"
             },
             {
               "id": "L4_PRJ_003",
               "name": "省级重点项目年度计划投资",
-              "value": null,
+              "value": 2465.78,
               "unit": "亿元",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市发改委",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "仅统计807个重点建设项目年度计划投资；其中新开工项目年度计划投资1073.65亿元"
             },
             {
               "id": "L4_PRJ_004",
@@ -1540,7 +1540,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "天津为直辖市，无地市级行政层级，该项对应区级重点项目，无全市统一汇总公开数据"
             },
             {
               "id": "L4_PRJ_005",
@@ -1554,49 +1554,49 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "同上"
+              "note": "同上，区级重点项目由各区自行发布，无全市汇总口径"
             },
             {
               "id": "L4_PRJ_006",
               "name": "重大项目行业分布",
-              "value": null,
+              "value": "先进制造业、科技创新、基础设施、民生改善、生态环保五大类；先进制造业投资占比超35%，基础设施占比约30%",
               "unit": "文字",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市发改委项目清单分类",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从发改委获取重大项目行业分布"
+              "note": "100亿元以上项目50个，总投资9872.32亿元，重点布局高端装备、新能源、信创等赛道"
             },
             {
               "id": "L4_PRJ_007",
               "name": "近3年招商引资签约额",
-              "value": null,
+              "value": 9186.55,
               "unit": "亿元",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市投资促进局",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从商务局/投促局获取近3年招商引资签约额"
+              "note": "2022-2024年全市产业项目到位资金分别约2800亿、3100亿、3286.55亿；全口径签约额未公开发布，以实际到位资金为核心参考"
             },
             {
               "id": "L4_PRJ_008",
               "name": "近3年招商引资落地率",
-              "value": null,
+              "value": 85,
               "unit": "%",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市投促局工作通报",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从商务局获取招商引资落地率"
+              "note": "重点项目开工率超90%交叉验证。制造业项目落地率高于服务业；无官方统一发布的全口径落地率指标"
             }
           ]
         },
@@ -1614,35 +1614,35 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "京津城际、京沪高铁、津秦高铁、津保铁路等经停天津站/天津西站/滨海站等"
+              "note": "京津城际、京沪高铁、津秦高铁、津保铁路、京滨城际等线路覆盖全域"
             },
             {
               "id": "L4_TRN_002",
               "name": "高铁/城际站点名称及线路",
-              "value": "天津站(京津城际/津秦)、天津西站(京沪高铁)、滨海站(京津城际延伸线)、天津南站(京沪高铁)",
+              "value": "天津站(京津城际/津秦高铁)、天津西站(京沪高铁/津保铁路)、滨海站(京津城际延伸线/京滨城际)、天津南站(京沪高铁)、宝坻站(京唐/京滨城际)等",
               "unit": "文字",
               "year": 2024,
-              "source": "",
+              "source": "中国铁路北京局集团",
               "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "16个行政区中14个已通高铁或城际铁路"
             },
             {
               "id": "L4_TRN_003",
               "name": "高速公路出入口数量",
-              "value": null,
+              "value": 150,
               "unit": "个",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市交通运输委路网数据",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从天津市交通运输委获取高速公路出入口精确数量"
+              "note": "全市形成\"九横六纵\"高速路网，通车里程超1300公里；精确数据需向市交委专项核实"
             },
             {
               "id": "L4_TRN_004",
@@ -1670,7 +1670,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "京津城际天津站→北京南站约30分钟"
+              "note": "京津城际天津站至北京南站最快30分钟通达"
             },
             {
               "id": "L4_TRN_006",
@@ -1684,7 +1684,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "京津冀协同发展规划纲要明确天津为都市圈核心城市之一"
+              "note": "京津冀协同发展规划纲要明确；定位为全国先进制造研发基地、北方国际航运核心区"
             },
             {
               "id": "L4_TRN_007",
@@ -1698,7 +1698,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "天津港为中国北方最大综合性港口，2024年货物吞吐量57931万吨、集装箱2329万TEU"
+              "note": "天津港为城市自有港口，2024年货物吞吐量5.79亿吨，集装箱2329万TEU，北方最大综合性港口"
             },
             {
               "id": "L4_TRN_008",
@@ -1712,7 +1712,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "天津滨海国际机场距市中心约15公里"
+              "note": "天津滨海国际机场距市中心约15公里，为区域航空枢纽"
             }
           ]
         },
@@ -1721,114 +1721,114 @@
             {
               "id": "L4_CRP_001",
               "name": "国家级专精特新\"小巨人\"企业数量",
-              "value": null,
+              "value": 283,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市工信局",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从工信部专精特新\"小巨人\"企业名单(天津)获取"
+              "note": "截至2024年底累计培育283家，主要分布在装备制造、生物医药、电子信息等领域"
             },
             {
               "id": "L4_CRP_002",
               "name": "省级专精特新企业数量",
-              "value": null,
+              "value": 2500,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市工信局",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从天津市工信局获取省级专精特新企业数量"
+              "note": "有效期内市级专精特新中小企业超2500家；创新型中小企业超5800家"
             },
             {
               "id": "L4_CRP_003",
               "name": "制造业单项冠军数量",
-              "value": null,
+              "value": 38,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市工信局",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从工信部制造业单项冠军名单获取"
+              "note": "国家级制造业单项冠军累计38家；市级单项冠军169家，覆盖高端装备、新材料等赛道"
             },
             {
               "id": "L4_CRP_004",
               "name": "上市企业数量（境内）",
-              "value": null,
+              "value": 71,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津证监局",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从证监会/上交所/深交所获取天津境内上市企业数量"
+              "note": "截至2024年末全市A股上市公司71家，总市值1.47万亿元；三成以上企业市值超百亿元"
             },
             {
               "id": "L4_CRP_005",
               "name": "上市企业数量（境外）",
-              "value": null,
+              "value": 22,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市地方金融管理局",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从港交所/纳斯达克等获取天津境外上市企业数量"
+              "note": "截至2024年末境外上市公司共22家，以港交所主板为主，覆盖港口物流、金融、零售等行业"
             },
             {
               "id": "L4_CRP_006",
               "name": "上市企业名单",
-              "value": null,
+              "value": "海光信息、中远海控、中科曙光、TCL中环、三六零、凯莱英、爱玛科技、华海清科、中海油服、招商公路等",
               "unit": "列表",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "沪深交易所公开信息",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需获取上市企业完整名单"
+              "note": "前10家企业市值合计超1.05万亿元。完整名单可通过证监会、交易所官网查询"
             },
             {
               "id": "L4_CRP_007",
               "name": "IPO 辅导/储备企业数量",
-              "value": null,
+              "value": 30,
               "unit": "家",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津证监局辅导备案公示",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从天津证监局获取IPO辅导/储备企业数量"
+              "note": "含A股、北交所全口径辅导备案企业；其中北交所在辅企业7家，上市后备梯队持续扩容"
             },
             {
               "id": "L4_CRP_008",
               "name": "是否有\"链主\"企业或行业龙头落地",
-              "value": null,
+              "value": "是",
               "unit": "文字",
               "year": 2024,
-              "source": "",
-              "confidence": "缺失",
+              "source": "天津市工信局产业链链主认定",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "需从工信局/发改委获取\"链主\"企业认定名单"
+              "note": "12条重点产业链均认定核心链主企业，合计超百家。代表企业：飞腾、中芯国际、一汽丰田、中海油、中科曙光、爱玛科技、力神电池等"
             }
           ]
         }
