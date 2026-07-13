@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data raw files (large PDF/Excel — keep structure, ignore contents)
+# 如果原始文件太大，取消下面的注释：
+# data/raw/**/*.pdf
+# data/raw/**/*.xlsx
+
+# Node (如果将来用)
+node_modules/
