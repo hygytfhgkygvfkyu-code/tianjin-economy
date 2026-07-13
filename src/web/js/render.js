@@ -179,6 +179,7 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
     html += `<div class="section-block"><h3>${secName}</h3>`;
 
     // 按值类型分组：数值→卡片，文字→文本块
+    // 每组内有值在前，缺失在后
     const numIndicators = [];
     const textIndicators = [];
 
@@ -190,17 +191,30 @@ function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
       }
     }
 
+    // 缺失值排到末尾
+    numIndicators.sort((a, b) => {
+      if (a.value === null && b.value !== null) return 1;
+      if (a.value !== null && b.value === null) return -1;
+      return 0;
+    });
+
     // 数值指标 → 卡片网格
     if (numIndicators.length > 0) {
       html += renderCardGrid(numIndicators);
     }
 
-    // 文字/缺失指标 → 文本块
+    // 文字指标 → 文本块（有值在前，缺失在后）
+    textIndicators.sort((a, b) => {
+      if (a.value === null && b.value !== null) return 1;
+      if (a.value !== null && b.value === null) return -1;
+      return 0;
+    });
+
     for (const ind of textIndicators) {
       if (ind.value !== null && ind.value !== undefined) {
         html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)} ${ind.unit !== '文字' ? ind.unit : ''}</div>`;
       } else {
-        html += `<div class="text-value" style="color:var(--color-text-tertiary)"><strong>${ind.name}</strong>：数据暂缺</div>`;
+        html += `<div class="text-value text-value-missing"><strong>${ind.name}</strong>：数据暂缺</div>`;
       }
     }
 
