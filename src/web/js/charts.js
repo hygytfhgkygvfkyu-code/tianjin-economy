@@ -40,7 +40,7 @@ function chartOverviewGDP() {
       extraCssText: 'box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-radius: 10px;',
     },
     legend: { bottom: 0, textStyle: { color: '#6e6e73' } },
-    grid: { top: 60, right: 60, bottom: 32, left: 48 },
+    grid: { top: 60, right: 60, bottom: 50, left: 48 },
     xAxis: { type: 'category', data: years, axisLine: { lineStyle: { color: '#e8e8ed' } },
       axisLabel: { color: '#6e6e73' } },
     yAxis: [
@@ -74,7 +74,7 @@ function chartLayer1GDP() {
   initChart('chart-l1-gdp', {
     tooltip: { trigger: 'axis' },
     legend: { bottom: 0 },
-    grid: { top: 60, right: 24, bottom: 32, left: 80 },
+    grid: { top: 60, right: 24, bottom: 50, left: 80 },
     xAxis: { type: 'category', data: ['GDP（亿元）'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
@@ -90,7 +90,7 @@ function chartLayer1GDP() {
   initChart('chart-l1-ratio', {
     tooltip: { trigger: 'axis' },
     legend: { bottom: 0 },
-    grid: { top: 60, right: 24, bottom: 32, left: 48 },
+    grid: { top: 60, right: 24, bottom: 50, left: 48 },
     xAxis: { type: 'category', data: ['人均GDP\n（万元）', 'GDP增速\n（%）', '城镇化率\n（%）'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
@@ -158,7 +158,7 @@ function chartLayer3Aging() {
     </div>`;
   initChart('chart-l3-age', {
     tooltip: { trigger: 'axis' },
-    grid: { top: 8, right: 16, bottom: 32, left: 48 },
+    grid: { top: 8, right: 16, bottom: 50, left: 48 },
     xAxis: { type: 'category', data: ['65岁以上占比','劳动年龄占比'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
