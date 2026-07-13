@@ -2,7 +2,7 @@
 
 const CHART_COLORS = [
   '#0071e3', '#5856d6', '#34c759', '#ff9f0a',
-  '#ff3b30', '#0077c8', '#af52de', '#00c7be',
+  '#ff3b30', '#aeaeb2', '#af52de', '#00c7be',
 ];
 
 function initChart(domId, option) {
@@ -40,7 +40,7 @@ function chartOverviewGDP() {
       extraCssText: 'box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-radius: 10px;',
     },
     legend: { bottom: 0, textStyle: { color: '#6e6e73' } },
-    grid: { top: 8, right: 60, bottom: 32, left: 48 },
+    grid: { top: 60, right: 60, bottom: 32, left: 48 },
     xAxis: { type: 'category', data: years, axisLine: { lineStyle: { color: '#e8e8ed' } },
       axisLabel: { color: '#6e6e73' } },
     yAxis: [
@@ -74,7 +74,7 @@ function chartLayer1GDP() {
   initChart('chart-l1-gdp', {
     tooltip: { trigger: 'axis' },
     legend: { bottom: 0 },
-    grid: { top: 8, right: 16, bottom: 32, left: 60 },
+    grid: { top: 60, right: 24, bottom: 32, left: 80 },
     xAxis: { type: 'category', data: ['GDP（亿元）'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
@@ -90,7 +90,7 @@ function chartLayer1GDP() {
   initChart('chart-l1-ratio', {
     tooltip: { trigger: 'axis' },
     legend: { bottom: 0 },
-    grid: { top: 8, right: 16, bottom: 32, left: 48 },
+    grid: { top: 60, right: 24, bottom: 32, left: 48 },
     xAxis: { type: 'category', data: ['人均GDP\n（万元）', 'GDP增速\n（%）', '城镇化率\n（%）'] },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
     series: [
