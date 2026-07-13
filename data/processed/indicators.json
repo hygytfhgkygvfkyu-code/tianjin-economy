@@ -66,7 +66,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "直辖市不参与省域县域排名；2024年天津GDP在全国城市中位列第12位（宁波18147.7亿元超越天津）"
+              "note": "直辖市不参与省域县域排名；2024年居全国城市第12位，较2023年下滑1个位次（被宁波超越）"
             },
             {
               "id": "L1_ECO_005",
@@ -98,7 +98,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "年鉴决算数2134.20亿元（公报初步数2133.68亿元），税收收入1620.73亿元占比76.0%"
             },
             {
               "id": "L1_FIN_002",
@@ -126,7 +126,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "年鉴决算数3627.18亿元（公报初步数3620.56亿元），民生支出占比稳定在75%以上"
             },
             {
               "id": "L1_FIN_004",
@@ -140,7 +140,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "2134.20 / 3627.18 × 100%"
+              "note": "2134.20 / 3627.18 × 100% ≈ 58.8%"
             }
           ]
         },
@@ -186,7 +186,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "1364 - 1194.60 = 169.40万人净流入"
+              "note": "1364 - 1194.60 = +169.40万人净流入"
             },
             {
               "id": "L1_POP_004",
@@ -200,7 +200,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "城镇人口1173.18万 / 常住人口1364万"
+              "note": "城镇人口1173.18万 / 常住人口1364万；高于全国均值(66.16%)19.85个百分点"
             },
             {
               "id": "L1_POP_005",
@@ -214,7 +214,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": "down",
-              "note": "出生率4.99‰，死亡率6.96‰"
+              "note": "出生率4.99‰，死亡率6.96‰，已进入人口负增长阶段"
             }
           ]
         },
@@ -232,7 +232,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "同比增长4.2%"
             },
             {
               "id": "L1_INC_002",
@@ -246,7 +246,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "同比增长6.0%，农村增速快于城镇1.8个百分点，城乡差距持续收窄"
             },
             {
               "id": "L1_INC_003",
@@ -260,7 +260,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "57705 / 32715 ≈ 1.76"
+              "note": "57705 / 32715 ≈ 1.76，较上年继续收窄"
             }
           ]
         },
@@ -278,7 +278,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "中外资金融机构本外币存款余额，年末数据"
+              "note": "中外资金融机构本外币存款余额，同比增长6.4%"
             },
             {
               "id": "L1_BNK_002",
@@ -292,7 +292,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "中外资金融机构本外币贷款余额，年末数据（此前误用人民币口径44999.99，已更正为本外币口径）"
+              "note": "中外资金融机构本外币贷款余额，同比增长3.2%；制造业贷款余额增长6.5%"
             },
             {
               "id": "L1_BNK_003",
@@ -306,7 +306,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "46202.82 / 47358.43 × 100% ≈ 97.6%（此前误用人民币口径计算95.0%，已更正）"
+              "note": "46202.82 / 47358.43 × 100% ≈ 97.6%，资金使用效率处于较高水平"
             }
           ]
         },
@@ -338,7 +338,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": "down",
-              "note": "同比下降3.13%，系第五次全国经济普查修订2023年基数所致。剔除基数修订因素，实际消费市场平稳"
+              "note": "公报口径-3.1%，年鉴精确值-3.13%；下降系第五次经济普查修订2023年基数所致，剔除基数因素后消费市场平稳"
             },
             {
               "id": "L1_DMD_003",
@@ -352,7 +352,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": "up",
-              "note": "固定资产投资(不含农户)同比增长3.06%"
+              "note": "公报口径3.1%，年鉴精确值3.06%；基础设施投资+12.7%，高技术产业投资+12.1%，民间投资+7.6%"
             },
             {
               "id": "L1_DMD_004",
@@ -366,7 +366,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "进出口总额(人民币计价)。美元口径：出口549.97亿美元，进口593.05亿美元，全年为贸易逆差"
+              "note": "人民币计价。进口4201.86亿元(-4.0%)，出口3913.75亿元(+7.8%)，全年贸易逆差"
             }
           ]
         },
@@ -384,7 +384,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": "年鉴和统计公报均未列示工业用电量增速。参考：全国第二产业用电量+5.1%；天津规上工业发电量+1.8%（非用电量）；上半年新动能工业用电+7.77%但无全年数。需向国网天津电力公司申请专项数据"
+              "note": "无官方全年公开数据。参考：一季度工业用电量+4.8%、全年规上工业发电量+1.8%、全国二产用电+5.1%。需向国网天津电力公司申请"
             },
             {
               "id": "L1_CHK_002",
@@ -398,7 +398,7 @@
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": "up",
-              "note": "全年货运总量59679.91万吨；铁路+3.9%、公路+6.0%、水运+0.4%"
+              "note": "全年货运总量59679.91万吨。铁路+3.9%、公路+6.0%、水运+0.4%。货运增速4.4%与GDP增速5.1%基本匹配"
             }
           ]
         }
