@@ -8,7 +8,6 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="assets/print.css" media="print">
-  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5/dist/echarts.min.js"></script>
 </head>
 <body>
 
@@ -138,6 +137,10 @@
     <span class="theme-icon">🌙</span>
   </button>
 
+  <!-- ECharts（国内CDN + 回退） -->
+  <script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.5.0/echarts.min.js"
+          onerror="var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/echarts@5.5/dist/echarts.min.js';document.head.appendChild(s);">
+  </script>
   <script src="js/data-embedded.js"></script>
   <script src="js/utils.js"></script>
   <script src="js/data-loader.js"></script>

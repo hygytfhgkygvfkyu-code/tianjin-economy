@@ -8,6 +8,10 @@ const CHART_COLORS = [
 function initChart(domId, option) {
   const dom = document.getElementById(domId);
   if (!dom) return null;
+  if (typeof echarts === 'undefined') {
+    dom.innerHTML = '<div style=\"display:flex;align-items:center;justify-content:center;height:100%;color:#aeaeb2;font-size:14px\">图表组件加载中...</div>';
+    return null;
+  }
   const chart = echarts.init(dom);
   // 默认设置
   const defaults = {
