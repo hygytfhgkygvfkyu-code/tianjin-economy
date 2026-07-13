@@ -58,3 +58,126 @@ function chartOverviewGDP() {
     ],
   });
 }
+
+/** Layer 1: GDP 历年趋势（概览页已有，这里做对比柱状图 vs 全国） */
+function chartLayer1GDP() {
+  const dom = document.getElementById('layer1Charts');
+  if (!dom) return;
+  dom.innerHTML = '<div class="chart-container" id="chart-l1-gdp" style="min-height:400px"></div>';
+  initChart('chart-l1-gdp', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0 },
+    grid: { top: 8, right: 16, bottom: 32, left: 60 },
+    xAxis: { type: 'category', data: ['GDP(亿元)','人均GDP(万元)','增速(%)','城镇化率(%)'] },
+    yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
+    series: [
+      { name: '天津', type: 'bar', data: [18024, 13.21, 5.1, 86.01],
+        itemStyle: { color: CHART_COLORS[0], borderRadius: [6,6,0,0] } },
+      { name: '全国均值', type: 'bar', data: [9500, 9.5, 5.0, 66.16],
+        itemStyle: { color: CHART_COLORS[5], borderRadius: [6,6,0,0] } },
+    ],
+  });
+}
+
+/** Layer 2: 三次产业环形图 */
+function chartLayer2Industry() {
+  const dom = document.getElementById('layer2Charts');
+  if (!dom) return;
+  dom.innerHTML = `
+    <div class="chart-container" id="chart-l2-pie" style="min-height:400px">
+      <div class="chart-title">三次产业结构（2024年）</div>
+    </div>
+    <div class="chart-container" id="chart-l2-top5" style="min-height:400px">
+      <div class="chart-title">工业 TOP5 行业营收（亿元）</div>
+    </div>`;
+  initChart('chart-l2-pie', {
+    tooltip: { trigger: 'item', formatter: '{b}: {c}亿元 ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['50%', '75%'],
+      label: { formatter: '{b}\n{d}%' },
+      data: [
+        { value: 284.28, name: '第一产业', itemStyle: { color: CHART_COLORS[2] } },
+        { value: 6214.27, name: '第二产业', itemStyle: { color: CHART_COLORS[0] } },
+        { value: 11525.77, name: '第三产业', itemStyle: { color: CHART_COLORS[1] } },
+      ],
+    }],
+  });
+  initChart('chart-l2-top5', {
+    tooltip: { trigger: 'axis' },
+    grid: { top: 8, right: 40, bottom: 8, left: 120 },
+    xAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
+    yAxis: { type: 'category', inverse: true, data: ['医药制造','黑色金属','电子信息','装备制造','石油化工'],
+      axisLabel: { color: '#6e6e73' } },
+    series: [{
+      type: 'bar', data: [{ value: 779.14, itemStyle: { color: CHART_COLORS[2] } },
+        { value: 2627.9, itemStyle: { color: CHART_COLORS[4] } },
+        { value: 2146.06, itemStyle: { color: CHART_COLORS[5] } },
+        { value: 1930, itemStyle: { color: CHART_COLORS[0] } },
+        { value: 4500, itemStyle: { color: CHART_COLORS[3] } }],
+      barWidth: '50%', borderRadius: [0,6,6,0],
+      label: { show: true, position: 'right', formatter: '{c}亿' },
+    }],
+  });
+}
+
+/** Layer 3: 老龄化 vs 全国 */
+function chartLayer3Aging() {
+  const dom = document.getElementById('layer3Charts');
+  if (!dom) return;
+  dom.innerHTML = `
+    <div class="chart-container" id="chart-l3-age" style="min-height:400px">
+      <div class="chart-title">老龄化对比（65岁以上占比 %）</div>
+    </div>
+    <div class="chart-container" id="chart-l3-tax" style="min-height:400px">
+      <div class="chart-title">税与非税收入结构</div>
+    </div>`;
+  initChart('chart-l3-age', {
+    tooltip: { trigger: 'axis' },
+    grid: { top: 8, right: 16, bottom: 32, left: 48 },
+    xAxis: { type: 'category', data: ['65岁以上占比','劳动年龄占比'] },
+    yAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
+    series: [
+      { name: '天津', type: 'bar', data: [20.47, 53.4], itemStyle: { color: CHART_COLORS[0], borderRadius: [6,6,0,0] } },
+      { name: '全国', type: 'bar', data: [15.4, 62.0], itemStyle: { color: CHART_COLORS[5], borderRadius: [6,6,0,0] } },
+    ],
+  });
+  initChart('chart-l3-tax', {
+    tooltip: { trigger: 'item', formatter: '{b}: {c}亿元 ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['45%', '70%'],
+      data: [
+        { value: 1621.25, name: '税收收入(76.0%)', itemStyle: { color: CHART_COLORS[2] } },
+        { value: 512.95, name: '非税收入(24.0%)', itemStyle: { color: CHART_COLORS[3] } },
+      ],
+    }],
+  });
+}
+
+/** Layer 4: 项目投资 + 企业梯度 */
+function chartLayer4Projects() {
+  const dom = document.getElementById('layer4Charts');
+  if (!dom) return;
+  dom.innerHTML = `
+    <div class="chart-container" id="chart-l4-enterprise" style="min-height:400px">
+      <div class="chart-title">企业梯度金字塔</div>
+    </div>`;
+  initChart('chart-l4-enterprise', {
+    tooltip: { trigger: 'axis' },
+    grid: { top: 8, right: 40, bottom: 8, left: 80 },
+    xAxis: { type: 'value', splitLine: { lineStyle: { color: '#f0f0f2' } } },
+    yAxis: { type: 'category', inverse: true,
+      data: ['IPO储备','上市企业','单项冠军','省级专精特新','小巨人'],
+      axisLabel: { color: '#6e6e73' } },
+    series: [{
+      type: 'bar', barWidth: '50%', borderRadius: [0,6,6,0],
+      label: { show: true, position: 'right' },
+      data: [
+        { value: 30, itemStyle: { color: CHART_COLORS[2] } },
+        { value: 93, itemStyle: { color: CHART_COLORS[1] } },
+        { value: 38, itemStyle: { color: CHART_COLORS[3] } },
+        { value: 2500, itemStyle: { color: CHART_COLORS[5] } },
+        { value: 283, itemStyle: { color: CHART_COLORS[0] } },
+      ],
+    }],
+  });
+}

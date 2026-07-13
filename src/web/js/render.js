@@ -163,3 +163,53 @@ function renderCardGrid(indicators, cols) {
   const cards = indicators.map(ind => createCard(ind)).join('');
   return `<div class="${cls}">${cards}</div>`;
 }
+
+/* ----- 逐层渲染 ----- */
+
+/** 通用层渲染 */
+function renderLayer(layerKey, layerTitle, layerSubtitle, assessmentText) {
+  const layer = DATA.indicators.layers[layerKey];
+  if (!layer) return '<div class="error-bar">层数据未找到</div>';
+
+  const sections = layer.sections;
+  let html = `<h2>${layerTitle}</h2><p class="section-subtitle">${layerSubtitle}</p>`;
+
+  for (const [secName, secData] of Object.entries(sections)) {
+    const indicators = secData.indicators;
+    // 判断该 section 的数据类型
+    const hasNumeric = indicators.some(i => typeof i.value === 'number');
+    const hasText = indicators.some(i => typeof i.value === 'string');
+    const hasMissing = indicators.some(i => i.value === null || i.value === undefined);
+
+    html += `<div class="section-block"><h3>${secName}</h3>`;
+
+    if (hasText && !hasNumeric) {
+      // 纯文字/列表型 section
+      for (const ind of indicators) {
+        if (ind.value !== null && ind.value !== undefined) {
+          html += `<div class="text-value"><strong>${ind.name}</strong>：${String(ind.value)}</div>`;
+        } else {
+          html += `<div class="text-value" style="color:var(--color-text-tertiary)"><strong>${ind.name}</strong>：数据暂缺</div>`;
+        }
+      }
+    } else {
+      // 数值型 section → 卡片
+      html += renderCardGrid(indicators);
+    }
+
+    html += '</div>';
+  }
+
+  // 研判结论
+  html += createAssessmentBox(`${layerTitle}研判`, [], [], assessmentText);
+  return html;
+}
+
+const LAYER_ASSESSMENTS = {
+  layer1: '经济体量处于全国城市第12位，人均GDP 13.21万元高于全国均值。财政自给率58.8%处于中等水平，人口净流入169万支撑总量稳定，但自然增长率-1.97‰已进入负增长阶段。消费增速受统计口径修订影响为负，实际消费市场基本平稳。',
+  layer2: '三二一产业结构(1.6:34.5:63.9)，服务业主导特征显著。12条重点产业链体系完整，工业利润同比增长7.8%，制造业投资增长12.7%为投资核心拉动力。一产就业占比极低与产值占比相匹配，无显著农业隐性失业。高新技术企业突破1.2万家，数字经济占GDP 7.2%。',
+  layer3: '税收占比76%处于健康区间，但土地出让收入连续三年下行(612→546→476亿)。法定债务率约320%偏高，城投有息负债/GDP约112%，化债为当前财政首要任务。深度老龄化(65岁以上20.47%)是中长期最大隐忧。R&D占GDP 3.44%全国领先，技术合同成交额1862.5亿(+15.2%)创新转化活跃。',
+  layer4: '43个省级以上开发区工业产值占全市规上80%，产业集聚效应显著。1060个重点项目总投资2.01万亿，年度计划投资2465.78亿创历年新高。高铁覆盖14个行政区，天津港货物吞吐量5.79亿吨为北方最大港口。专精特新"小巨人"283家，A股上市公司71家总市值1.47万亿。',
+  layer5: '三甲医院30家、千人床位5.37张，公共服务设施完善。5G乡级以上全覆盖、千兆宽带全覆盖，新基建水平全国前列。本科30所+高职26所在校生71万，高校资源丰富。技术人才缺口超16万、毕业生留存率约55%偏低，受北京虹吸效应人才结构性问题突出。',
+};
+

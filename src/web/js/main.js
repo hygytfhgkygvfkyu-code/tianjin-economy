@@ -40,13 +40,29 @@
     footerEl.textContent = `数据更新于 ${DATA.indicators.meta.updated}`;
   }
 
-  // 暂渲染 layer 骨架（阶段I完善）
-  for (let i = 1; i <= 5; i++) {
-    const sectionsEl = document.getElementById(`layer${i}Sections`);
-    if (sectionsEl) {
-      sectionsEl.innerHTML = '<div class="loading-bar" style="padding:24px">本层详细数据即将上线</div>';
+  // 渲染五层
+  const layerConfigs = [
+    { key: 'layer1_核心总量', num: 1, title: '第一层：核心总量指标', sub: '县域经济基本面画像 —— 2024年度天津市全市口径' },
+    { key: 'layer2_产业结构占比', num: 2, title: '第二层：产业结构占比', sub: '县域经济支柱拆解 —— 识别核心支撑产业与就业载体' },
+    { key: 'layer3_发展潜力与风险', num: 3, title: '第三层：发展潜力与风险研判', sub: '可持续性评估 —— 跳出当期数据，判断中长期增长动力与潜在风险' },
+    { key: 'layer4_空间格局与产业载体', num: 4, title: '第四层：空间格局与产业载体', sub: '增量落地的承载力 —— 评估承载产业落地的物理空间、通道条件与项目储备' },
+    { key: 'layer5_社会发展与人才生态', num: 5, title: '第五层：社会发展与人才生态', sub: '软环境与人力资本评估 —— 公共服务承载力、人才供给质量、供需匹配' },
+  ];
+
+  for (const cfg of layerConfigs) {
+    const el = document.getElementById(`layer${cfg.num}Sections`);
+    if (el) {
+      el.innerHTML = renderLayer(cfg.key, cfg.title, cfg.sub, LAYER_ASSESSMENTS[`layer${cfg.num}`]);
     }
   }
+
+  // 各层图表（延迟初始化）
+  setTimeout(() => {
+    try { chartLayer1GDP(); } catch(e) { console.warn(e); }
+    try { chartLayer2Industry(); } catch(e) { console.warn(e); }
+    try { chartLayer3Aging(); } catch(e) { console.warn(e); }
+    try { chartLayer4Projects(); } catch(e) { console.warn(e); }
+  }, 200);
 
   // 综合研判页
   const assessEl = document.getElementById('assessmentTable');
