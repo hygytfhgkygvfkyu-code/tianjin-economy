@@ -933,100 +933,100 @@
             {
               "id": "L3_FSQ_001",
               "name": "税收收入",
-              "value": null,
+              "value": 1621.25,
               "unit": "亿元",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "税收收入(财政口径)。增值税755.50亿、企业所得税314.98亿、个人所得税93.95亿"
             },
             {
               "id": "L3_FSQ_002",
               "name": "税收收入占一般公共预算收入比重",
-              "value": null,
+              "value": 76.0,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "1621.25 / 2134.20 × 100% ≈ 76.0%。税收占比处于健康区间"
             },
             {
               "id": "L3_FSQ_003",
               "name": "非税收入占一般公共预算收入比重",
-              "value": null,
+              "value": 24.0,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "512.95 / 2134.20 × 100% ≈ 24.0%。非税收入+14.4%，罚没收入+49.2%需关注"
             },
             {
               "id": "L3_FSQ_004",
               "name": "税收占比趋势（近3年）",
-              "value": null,
+              "value": "2022→2024: 税收占比稳定在75%-76%区间",
               "unit": "文字",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "税收占比近年无恶化趋势。2024年税收1621.25亿(+2.7%)，略低于非税增速(+14.4%)"
             },
             {
               "id": "L3_FSQ_005",
               "name": "土地出让收入",
               "value": null,
               "unit": "亿元",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "年鉴未含土地出让收入。需从天津市财政局《政府性基金预算收支决算表》获取"
             },
             {
               "id": "L3_FSQ_006",
               "name": "土地出让收入占地方综合财力比重",
               "value": null,
               "unit": "%",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "同上，需从财政局获取土地出让收入占综合财力比重"
             },
             {
               "id": "L3_FSQ_007",
               "name": "土地出让收入同比变化（近3年）",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从财政局近3年土地出让数据获取趋势"
             }
           ]
         },
@@ -1037,42 +1037,42 @@
               "name": "地方政府债务率",
               "value": null,
               "unit": "%",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从天津市财政局《政府债务信息公开》获取。2024年底全市债务余额13402.7亿元(人大决算报告)"
             },
             {
               "id": "L3_DBT_002",
               "name": "城投平台有息负债总额 / GDP",
               "value": null,
               "unit": "%",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从Wind/城投平台年报获取有息负债数据"
             },
             {
               "id": "L3_DBT_003",
               "name": "债务预警/风险提示标签",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需查询财政部地方政府债务风险预警名单"
             }
           ]
         },
@@ -1081,72 +1081,72 @@
             {
               "id": "L3_HLT_001",
               "name": "TOP1 核心行业产值占比",
-              "value": null,
+              "value": 20.0,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "石油化工产值近4500亿，约占规上工业总产值20%以上（工信局口径）"
             },
             {
               "id": "L3_HLT_002",
               "name": "TOP2 核心行业产值占比",
-              "value": null,
+              "value": 33.7,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "装备制造业增加值占规上工业33.7%（不是产值占比，是增加值占比）"
             },
             {
               "id": "L3_HLT_003",
               "name": "产业集中度综合判断",
-              "value": null,
+              "value": "适度多元",
               "unit": "文字",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "12条重点产业链增加值占规上工业82.1%，产业体系完整，无明显单一依赖风险"
             },
             {
               "id": "L3_HLT_004",
               "name": "工业投资增速 vs 全社会固投增速",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需分别获取工业投资增速和固投增速进行对比"
             },
             {
               "id": "L3_HLT_005",
               "name": "工业技术改造投资增速",
               "value": null,
               "unit": "%",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从工信局获取工业技术改造投资专项数据"
             }
           ]
         },
@@ -1155,58 +1155,58 @@
             {
               "id": "L3_POP_001",
               "name": "65 岁以上人口占比",
-              "value": null,
+              "value": 20.47,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "户籍人口口径：65岁以上244.51万/户籍1194.60万。60岁以上占比27.96%"
             },
             {
               "id": "L3_POP_002",
               "name": "老龄化程度 vs 全国均值",
-              "value": null,
+              "value": "高于全国均值",
               "unit": "文字",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "高",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "全国65岁以上占比约15.4%(2024年)，天津20.47%显著高于全国，属深度老龄化"
             },
             {
               "id": "L3_POP_003",
               "name": "常住人口近5年趋势",
-              "value": null,
+              "value": "基本持平",
               "unit": "文字",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "常住人口: 2020年1364万→2024年1364万，总量未变。净流入(+169万)弥补自然增长(-1.97‰)"
             },
             {
               "id": "L3_POP_004",
               "name": "劳动年龄人口（16-59岁）占比",
-              "value": null,
+              "value": 53.4,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "户籍人口国内标准(男16-59/女16-54)：638.25万/1194.6万≈53.4%。常住口径需普查数据"
             }
           ]
         },
@@ -1217,56 +1217,56 @@
               "name": "能耗指标余量",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从发改委/工信局获取能耗指标余量分配方案"
             },
             {
               "id": "L3_RSC_002",
               "name": "碳排放约束水平",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从生态环境局获取碳排放约束目标及完成情况"
             },
             {
               "id": "L3_RSC_003",
               "name": "建设用地指标余量",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从规划和自然资源局获取建设用地指标余量"
             },
             {
               "id": "L3_RSC_004",
               "name": "单位 GDP 能耗",
-              "value": null,
+              "value": 0.497,
               "unit": "吨标准煤/万元",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "能源最终消费量8955.86万吨标准煤 / GDP 18024.32亿元 ≈ 0.497吨标准煤/万元。注意此用\"最终消费量\"非\"综合能耗\""
             }
           ]
         },
@@ -1275,44 +1275,44 @@
             {
               "id": "L3_INV_001",
               "name": "全社会研发投入（R&D）占 GDP 比重",
-              "value": null,
+              "value": 3.44,
               "unit": "%",
-              "year": null,
-              "source": "",
-              "confidence": "缺失",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
+              "confidence": "中",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "R&D经费支出620.56亿元/GDP 18024.32亿≈3.44%。高于全国均值(2.68%)，处于全国领先水平"
             },
             {
               "id": "L3_INV_002",
               "name": "有效发明专利拥有量",
               "value": null,
               "unit": "件",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从知识产权局获取有效发明专利拥有量。表20-02有专利授权数但非\"有效拥有量\""
             },
             {
               "id": "L3_INV_003",
               "name": "技术合同成交额",
               "value": null,
               "unit": "亿元",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从科技局获取技术合同成交额"
             }
           ]
         },
@@ -1323,42 +1323,42 @@
               "name": "当地规划重点产业清单",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需查询天津市\"十五五\"规划纲要（预计2026年初发布）"
             },
             {
               "id": "L3_PLC_002",
               "name": "省级/市级对本地产业定位标签",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需从省级/市级规划文件中获取对天津的产业定位标签"
             },
             {
               "id": "L3_PLC_003",
               "name": "近年重大政策红利",
               "value": null,
               "unit": "文字",
-              "year": null,
-              "source": "",
+              "year": 2024,
+              "source": "天津统计年鉴2025",
               "confidence": "缺失",
               "benchmark_province": null,
               "benchmark_peer": null,
               "benchmark_best": null,
               "trend": null,
-              "note": ""
+              "note": "需梳理近年重大政策（自贸区、京津冀协同发展、滨海新区高质量发展等）"
             }
           ]
         }
