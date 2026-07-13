@@ -111,7 +111,19 @@ document.addEventListener('DOMContentLoaded', () => {
     a.addEventListener('click', () => links.classList.remove('open'));
   });
 
-  // 导航高亮（IntersectionObserver — 阶段J完善）
+  // 导航高亮（IntersectionObserver）
+  const navLinks = document.querySelectorAll('#navLinks a');
+  const sections = document.querySelectorAll('section[id]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+
   // 回到顶部
   const btn = document.getElementById('backToTop');
   if (btn) {
